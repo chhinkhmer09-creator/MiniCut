@@ -1,0 +1,6 @@
+{
+  "name": "MiniCut",
+  "description": "កម្មវិធីកាត់តវីដេអូលើកម្មវិធីរុករកជាភាសាខ្មែរ — កាត់តម្រឹម បន្ថែមអក្សរ តម្រងពណ៌ និងភ្លេងផ្ទៃក្រោយ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
